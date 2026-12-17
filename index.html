@@ -672,9 +672,8 @@
   if (document.readyState === 'complete') setTimeout(hideSplash, 1600);
   else window.addEventListener('load', function () { setTimeout(hideSplash, 1600); });  // ②
   // 표지를 톡 치면 기다리지 않고 바로 목록으로 — 표지는 인사일 뿐, 붙잡지 않는다
+  // (touchstart 가 아니라 click 으로 받는다: 손을 뗀 순간 뒤 목록이 같은 탭을 함께 먹지 않게)
   sp.addEventListener('click', hideSplash);
-  sp.addEventListener('touchstart', hideSplash, { passive: true });
-  sp.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') hideSplash(); });
 })();
 </script>
 
