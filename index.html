@@ -387,18 +387,18 @@
   .fs-tip.show{opacity:1}
 
   /* ── 스플래시(표지) ───────────────────────
-     그룹 댄스 크루 표지 한 장 — 화면을 가득 채우고 아주 천천히 다가온다.
+     검은 스튜디오의 5인조 아이돌 그룹 표지 한 장 — 화면을 가득 채우고 아주 천천히 다가온다.
      위아래 어둠을 얹어 '춤쌤' 글자가 어떤 화면 비율에서도 읽히게 한다. */
   .splash{
     position:fixed; inset:0; z-index:100;
-    background:#0c0616;
+    background:#050505;
     display:flex; align-items:flex-end; justify-content:center;
     overflow:hidden; transition:opacity .55s ease;
   }
   .splash.hide{opacity:0; pointer-events:none}
   .splash .s-bg{
     position:absolute; inset:0; width:100%; height:100%; z-index:1;
-    object-fit:cover; object-position:center 34%;
+    object-fit:cover; object-position:center 40%;
     transform:scale(1.03); animation:splashZoom 6s cubic-bezier(.16,.7,.3,1) forwards;
   }
   .splash .s-amb{                      /* 넓은 화면에서 양옆을 채우는 흐린 배경 */
@@ -406,14 +406,14 @@
     background:url("splash.webp") center/cover no-repeat;
     filter:blur(38px) brightness(.38) saturate(1.1);
   }
-  /* 가로가 넓은 화면(태블릿·PC)에서는 표지를 잘라내지 않고 세로 그대로 가운데에 — 크루 전원이 보이게 */
+  /* 가로가 넓은 화면(태블릿·PC)에서는 표지를 잘라내지 않고 세로 그대로 가운데에 — 아이돌 그룹 전원이 보이게 */
   @media (min-aspect-ratio: 3/4){
     .splash .s-bg{object-fit:contain; object-position:center}
   }
   .splash::after{                    /* 글자 가독용 위아래 결 */
     content:""; position:absolute; inset:0; z-index:2; pointer-events:none;
-    background:linear-gradient(180deg,rgba(8,4,14,.62) 0%,rgba(8,4,14,0) 20%,
-      rgba(8,4,14,0) 52%,rgba(8,4,14,.72) 88%,rgba(8,4,14,.92) 100%);
+    background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,0) 20%,
+      rgba(0,0,0,0) 52%,rgba(0,0,0,.72) 88%,rgba(0,0,0,.94) 100%);
   }
   @keyframes splashZoom{ from{transform:scale(1.14)} to{transform:scale(1.0)} }
   .splash .s-brand{

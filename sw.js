@@ -3,7 +3,7 @@
  * - data/videos.json 은 네트워크 우선: 새 목록을 먼저 받고, 네트워크가 없을 때만 마지막 목록을 쓴다.
  * - 유튜브 영상(iframe)·썸네일은 캐시하지 않는다. 원본은 항상 유튜브에서 직접 재생된다.
  */
-const CACHE_NAME = 'chumssem-v2'; // v2: 2026-12-18 — 표지를 그룹 댄스 크루 사진(splash.webp)으로 교체, 터치하면 바로 닫힘
+const CACHE_NAME = 'chumssem-v3'; // v3: 2026-12-18 — 표지를 검은 스튜디오의 5인조 아이돌 그룹(splash.webp)으로 교체
 const SHELL = [
   './',
   './index.html',
