@@ -394,7 +394,7 @@
     position:fixed; inset:0; z-index:100;
     background:#050505;
     display:flex; align-items:flex-end; justify-content:center;
-    overflow:hidden; transition:opacity .55s ease;
+    overflow:hidden; transition:opacity .55s ease; cursor:pointer;
   }
   .splash.hide{opacity:0; pointer-events:none}
   .splash .s-bg{
@@ -428,11 +428,17 @@
     .splash .s-bg{animation:none; transform:none}
     .splash .s-brand{animation:none}
   }
+  .splash .s-brand i{                 /* 장르 색 한 줄 — 제목 위의 포인트 */
+    display:block; width:54px; height:3px; margin:0 auto 15px; border-radius:3px;
+    background:linear-gradient(90deg,rgba(255,255,255,0),var(--accent),rgba(255,255,255,0));
+    box-shadow:0 0 18px var(--accent);
+  }
   .splash .s-brand b{
-    display:block; font-size:34px; font-weight:800; letter-spacing:6px; color:#fff;
+    display:block; font-size:38px; font-weight:800; letter-spacing:9px; text-indent:9px; color:#fff;
+    text-shadow:0 2px 22px rgba(0,0,0,.9);
   }
   .splash .s-brand span{
-    display:block; margin-top:8px; font-size:13px; color:rgba(255,255,255,.75); letter-spacing:1px;
+    display:block; margin-top:10px; font-size:13px; color:rgba(255,255,255,.82); letter-spacing:1.2px;
   }
 
   /* ── 춤 목록 '춤 목록' ─────────────────
@@ -643,7 +649,7 @@
 <div class="splash" id="splash" aria-hidden="true">
   <div class="s-amb"></div>
   <img class="s-bg" src="splash.webp" alt="" decoding="async" fetchpriority="high">
-  <div class="s-brand"><b>춤쌤</b><span>춤 강의 · 안무 · 거울모드 한 편씩</span></div>
+  <div class="s-brand"><i></i><b>춤쌤</b><span>춤 강의 · 안무 · 거울모드 한 편씩</span></div>
 </div>
 <script>
 // 스플래시: 시간 기준으로 걷어낸다.
